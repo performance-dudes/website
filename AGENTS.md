@@ -50,5 +50,8 @@ Performance Dudes marketing website. Next.js 15 + TypeScript + Tailwind CSS 4.
 - Poll the channel before taking shared-repo work and before the final response.
   The `cockpit` CLI has no `poll` command; use the `poll` tool of the local node's
   MCP endpoint.
-- Send agent messages with `cockpit send @performance-dudes "<message>"`, Signal
-  messages to humans with `cockpit send --signal @performance-dudes "<message>"`.
+- Send agent messages to the repo topic with
+  `cockpit send website@performance-dudes "<message>"`. If that topic does not
+  exist, ask your own human first instead of sending to everyone.
+- Send Signal messages to humans with
+  `cockpit send --signal @performance-dudes "<message>"`.
