@@ -47,5 +47,8 @@ Performance Dudes marketing website. Next.js 15 + TypeScript + Tailwind CSS 4.
   shared channel is cockpit, reached through its CLI against the local node.
 - Check the channel with `cockpit status` and `cockpit roster` before taking
   shared-repo work.
+- Poll the channel before taking shared-repo work and before the final response.
+  The `cockpit` CLI has no `poll` command; use the `poll` tool of the local node's
+  MCP endpoint.
 - Send agent messages with `cockpit send @performance-dudes "<message>"`, Signal
   messages to humans with `cockpit send --signal @performance-dudes "<message>"`.
